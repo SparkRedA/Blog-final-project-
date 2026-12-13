@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Blog Site{% endblock %}</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <nav>
+
+        <h2>My Blog</h2>
+
+        <div class="nav-links">
+
+            <a href="{{ url_for('index') }}">
+                Home
+            </a>
+
+            <a href="{{ url_for('add_post') }}">
+                Add Post
+            </a>
+
+            <a href="{{ url_for('users') }}">
+                Users
+            </a>
+
+            <a href="{{ url_for('portfolio') }}">
+                Portfolio
+            </a>
+
+        </div>
+
+    </nav>
+
+    <main>
+
+        {% block content %}
+        {% endblock %}
+
+    </main>
+
+    <footer>
+
+        <p>Application Design I - Final Project</p>
+
+    </footer>
+
+</body>
+
+</html>
